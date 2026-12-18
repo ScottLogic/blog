@@ -3,6 +3,22 @@ title: AI. Innovation. Revolution.
 date: 2026-12-18 12:30:00 Z
 categories:
 - Artificial Intelligence
+tags:
+- AI
+- Artificial Intelligence
+- Generative AI
+- AI Agents
+- Software Engineering
+- Software Development
+- SDLC
+- Legacy Modernisation
+- Prototyping
+- Innovation
+- Digital Transformation
+- Productivity
+- Creativity
+- Claude Code
+- Codex
 summary: AI is transforming how software gets planned, built and tested, and putting
   rapid prototyping in everyone's hands. In this post, I argue that the real revolution
   is still to come, and that it depends on human creativity.
